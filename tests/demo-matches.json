@@ -1,0 +1,365 @@
+{
+ "matches": [
+  {
+   "ids": [
+    "s1.1",
+    "s1.2",
+    "s1.3"
+   ],
+   "status": "not_a_claim",
+   "why": "Date in the title"
+  },
+  {
+   "ids": [
+    "s2.1"
+   ],
+   "refs": {
+    "parts": "sunbird-sales.xlsx|Q3 2026|B4:B8"
+   },
+   "expr": "sum(parts)*1000",
+   "why": "Sheet is in EGP thousands"
+  },
+  {
+   "ids": [
+    "s2.2"
+   ],
+   "refs": {
+    "new": "sunbird-sales.xlsx|Q3 2026|B4:B8",
+    "old": "sunbird-sales.xlsx|Q2 2026|B4:B8"
+   },
+   "expr": "sum(new)/sum(old)-1"
+  },
+  {
+   "ids": [
+    "s2.3"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B4"
+   },
+   "expr": "a*1000",
+   "why": "Sheet is in EGP thousands"
+  },
+  {
+   "ids": [
+    "s2.4"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B4",
+    "all": "sunbird-sales.xlsx|Q3 2026|B4:B8"
+   },
+   "expr": "a/sum(all)"
+  },
+  {
+   "ids": [
+    "s2.5"
+   ],
+   "refs": {
+    "new": "sunbird-sales.xlsx|Q3 2026|B6",
+    "old": "sunbird-sales.xlsx|Q2 2026|B6"
+   },
+   "expr": "new/old-1"
+  },
+  {
+   "ids": [
+    "s2.6"
+   ],
+   "refs": {
+    "new": "sunbird-sales.xlsx|Q3 2026|B7",
+    "old": "sunbird-sales.xlsx|Q2 2026|B7"
+   },
+   "expr": "new/old-1"
+  },
+  {
+   "ids": [
+    "s2.7"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B9"
+   },
+   "expr": "a*1000",
+   "compare": "about",
+   "why": "Q2 total used as the opening run rate"
+  },
+  {
+   "ids": [
+    "s3.1"
+   ],
+   "refs": {
+    "new": "sunbird-sales.xlsx|Q3 2026|B5",
+    "old": "sunbird-sales.xlsx|Q2 2026|B5"
+   },
+   "expr": "new/old-1",
+   "suggest": "Alexandria fell 2.4%"
+  },
+  {
+   "ids": [
+    "s3.2"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B4"
+   }
+  },
+  {
+   "ids": [
+    "s3.3"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B4"
+   }
+  },
+  {
+   "ids": [
+    "s3.4"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B5"
+   }
+  },
+  {
+   "ids": [
+    "s3.5"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B5"
+   }
+  },
+  {
+   "ids": [
+    "s3.6"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B6"
+   }
+  },
+  {
+   "ids": [
+    "s3.7"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B6"
+   }
+  },
+  {
+   "ids": [
+    "s3.8"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B7"
+   }
+  },
+  {
+   "ids": [
+    "s3.9"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B7"
+   }
+  },
+  {
+   "ids": [
+    "s3.10"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q3 2026|B8"
+   }
+  },
+  {
+   "ids": [
+    "s3.11"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Q2 2026|B8"
+   }
+  },
+  {
+   "ids": [
+    "s3.12"
+   ],
+   "refs": {
+    "p": "sunbird-sales.xlsx|Q3 2026|B4:B8"
+   },
+   "expr": "sum(p)"
+  },
+  {
+   "ids": [
+    "s3.13"
+   ],
+   "refs": {
+    "p": "sunbird-sales.xlsx|Q2 2026|B4:B8"
+   },
+   "expr": "sum(p)"
+  },
+  {
+   "ids": [
+    "s4.1"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C2"
+   }
+  },
+  {
+   "ids": [
+    "s4.2"
+   ],
+   "refs": {
+    "v": "sunbird-sales.xlsx|Q3 2026|B4:B8",
+    "o": "sunbird-sales.xlsx|Q3 2026|C4:C8"
+   },
+   "expr": "sum(v)*1000/sum(o)"
+  },
+  {
+   "ids": [
+    "s4.3"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C2"
+   },
+   "expr": "a*100"
+  },
+  {
+   "ids": [
+    "s4.4"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C3"
+   },
+   "expr": "a*100"
+  },
+  {
+   "ids": [
+    "s4.5"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C4"
+   },
+   "expr": "a*100"
+  },
+  {
+   "ids": [
+    "s4.6"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C6"
+   },
+   "expr": "a*100"
+  },
+  {
+   "ids": [
+    "s4.7"
+   ],
+   "refs": {
+    "a": "sunbird-sales.xlsx|Stores|C5"
+   },
+   "expr": "a*100"
+  },
+  {
+   "ids": [
+    "s5.1"
+   ],
+   "refs": {
+    "a": "customer-survey.docx|P2#1"
+   }
+  },
+  {
+   "ids": [
+    "s5.2"
+   ],
+   "refs": {
+    "new": "customer-survey.docx|P3#1",
+    "old": "customer-survey.docx|P3#2"
+   },
+   "expr": "new/old-1",
+   "why": "The slide says percent. The rise is 5 percentage points.",
+   "suggest": "Satisfaction rose 5 points to 87%"
+  },
+  {
+   "ids": [
+    "s5.3"
+   ],
+   "refs": {
+    "a": "customer-survey.docx|P3#1"
+   }
+  },
+  {
+   "ids": [
+    "s5.4"
+   ],
+   "refs": {
+    "old": "customer-survey.docx|P4#1",
+    "new": "customer-survey.docx|P4#2"
+   },
+   "expr": "(old-new)/old"
+  },
+  {
+   "ids": [
+    "s5.5"
+   ],
+   "refs": {
+    "a": "customer-survey.docx|P4#2"
+   }
+  },
+  {
+   "ids": [
+    "s5.6"
+   ],
+   "refs": {
+    "a": "customer-survey.docx|T1R2C2#1"
+   }
+  },
+  {
+   "ids": [
+    "s6.1"
+   ],
+   "refs": {
+    "n": "sunbird-sales.xlsx|Stores|B2:B6"
+   },
+   "expr": "sum(n)"
+  },
+  {
+   "ids": [
+    "s6.2"
+   ],
+   "status": "no_source",
+   "why": "No opening plan in either file"
+  },
+  {
+   "ids": [
+    "s6.3"
+   ],
+   "status": "no_source",
+   "why": "No market size in either file"
+  },
+  {
+   "ids": [
+    "s6.4"
+   ],
+   "refs": {
+    "v": "sunbird-sales.xlsx|Q3 2026|B4:B8",
+    "n": "sunbird-sales.xlsx|Stores|B2:B6"
+   },
+   "expr": "sum(v)*1000/sum(n)"
+  }
+ ],
+ "statements": [
+  {
+   "slide": 2,
+   "text": "Sales grew in every region",
+   "refs": {
+    "new": "sunbird-sales.xlsx|Q3 2026|B4:B8",
+    "old": "sunbird-sales.xlsx|Q2 2026|B4:B8"
+   },
+   "expr": "min(new/old) > 1",
+   "why": "Alexandria fell from 9,480 to 9,250",
+   "suggest": "Sales grew in four of five regions"
+  },
+  {
+   "slide": 4,
+   "text": "Cairo's digital share is double Upper Egypt's",
+   "refs": {
+    "c": "sunbird-sales.xlsx|Stores|C2",
+    "u": "sunbird-sales.xlsx|Stores|C5"
+   },
+   "expr": "c/u >= 1.95"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "deck-check",
+  "description": "An agent skill that checks the numbers in a deck against their source files.",
+  "owner": {
+    "name": "Mina Saad"
+  },
+  "plugins": [
+    {
+      "name": "deck-check",
+      "source": "./",
+      "description": "Check every number in a PowerPoint deck against its Excel, CSV or Word sources, with a marked-up report."
+    }
+  ]
+}
